@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operating Cadence"
+  short_description: "Daily product operations and weekly CEO review"
+  default_prompt: "Use $operating-cadence to set up or run my project operating cadence."

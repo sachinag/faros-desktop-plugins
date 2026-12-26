@@ -1,0 +1,8 @@
+{
+  "name": "operating-cadence",
+  "version": "1.0.0",
+  "description": "Faros Power Up: daily reliability and product-growth loops, plus a read-only weekly CEO briefing.",
+  "author": {"name": "Faros"},
+  "homepage": "https://desktop.faros.ai",
+  "repository": "https://github.com/sachinag/faros-desktop-plugins"
+}

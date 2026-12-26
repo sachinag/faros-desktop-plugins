@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "operating-cadence",
+  "version": "1.0.0",
+  "description": "Faros Power Up: run daily reliability and product-growth loops and a read-only weekly CEO review. Inspired by Elad Gil's AI-native teams.",
+  "author": {"name": "Faros"},
+  "homepage": "https://desktop.faros.ai",
+  "repository": "https://github.com/sachinag/faros-desktop-plugins",
+  "keywords": ["faros", "power-up", "product", "growth", "reliability", "operations", "weekly-review"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Operating Cadence",
+        "shortDescription": "Daily product operations and weekly CEO review",
+        "developerName": "Faros",
+        "category": "Productivity"
+      }
+    }
+  }
+}

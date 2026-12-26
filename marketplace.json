@@ -1,0 +1,14 @@
+{
+  "name": "faros-power-ups",
+  "owner": {"name": "Faros"},
+  "metadata": {"description": "Faros Desktop Power Ups"},
+  "plugins": [
+    {
+      "name": "operating-cadence",
+      "source": "./plugins/operating-cadence",
+      "description": "Operate your product every day and review outcomes every week.",
+      "version": "1.0.0",
+      "category": "Productivity"
+    }
+  ]
+}
